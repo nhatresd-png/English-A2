@@ -1,0 +1,256 @@
+// Pre-generated static contextual Vietnamese translations for all Test 1 & Test 2 Reading & Listening sections.
+// Zero AI API calls & 0ms instant reveal for every student!
+
+export const STATIC_BILINGUAL_TRANSLATIONS: Record<string, string[]> = {
+  "t1-rw-p1": [
+    "Ảnh hộ chiếu lấy ngay trong 5 phút.",
+    "Lớp học vẽ của Monica hôm nay sẽ chuyển sang phòng 31.",
+    "Bảo tàng Thành phố: Buổi nói chuyện về các họa sĩ thế kỷ 16 vào thứ Tư, 6 giờ 30 tối, giá vé 2 bảng.",
+    "Thư viện Trung tâm Nghệ thuật hiện đã đóng cửa vào các ngày thứ Sáu.",
+    "Cửa hàng Winton: Đang bán bưu thiếp do nhiếp ảnh gia của làng chúng ta chụp ở bên trong.",
+    "Cửa hàng đồ gia dụng: Giảm giá một nửa tất cả các loại sơn – chỉ áp dụng trong một tháng.",
+    "Đang sơn mới!: Vui lòng sử dụng lối vào khác.",
+    "Câu lạc bộ Nghệ thuật Burley: Bắt đầu bán tranh từ thứ Hai."
+  ],
+  "t1-rw-p3": [
+    "Lily: Chào Jennifer, rất vui được gặp bạn vào thứ Sáu này.",
+    "Jennifer: Ừ, mình không gặp bạn lâu lắm rồi.",
+    "Lily: Mấy giờ thì tàu của bạn đến?",
+    "Lily: Được rồi. Mình sẽ ra đón bạn. Tối hôm đó bạn có muốn đi chơi đâu không?",
+    "Lily: Nếu bạn muốn. Sau đó vào thứ Bảy, chúng mình có thể đi trung tâm mua sắm mới.",
+    "Lily: Và buổi tối chúng mình có thể đi dự tiệc của Oliver.",
+    "Lily: Ồ, gì cũng được. Không quan trọng đâu.",
+    "Lily: Ừ. Đó là một nơi tuyệt vời để tổ chức tiệc. Vậy hẹn gặp bạn vào thứ Sáu nhé.",
+    "[A] Mình phải về nhà lúc 6 giờ.",
+    "[B] Ừ, mình không gặp bạn lâu lắm rồi.",
+    "[C] Mình nghe nói chỗ đó rộng lắm.",
+    "[D] Anh ấy vẫn còn sống ở căn nhà cũ đó hả?",
+    "[E] Tàu chắc sẽ đến vào đầu giờ chiều.",
+    "[F] Chúng mình sẽ ở lại đó với anh ấy bao lâu?",
+    "[G] Mình nghĩ là mình sẽ mệt. Hay là chúng mình cứ ở nhà thôi?",
+    "[H] Tuyệt quá! Mình nên mang theo đồ gì để mặc đây?"
+  ],
+  "t1-rw-p4": [
+    "David Johnson đã yêu thích bơi lội suốt cả cuộc đời mình. Khi 27 tuổi, anh ấy tham gia một cuộc đua gần nhà ở Mỹ. Nước biển rất lạnh và David bắt đầu cảm thấy không khỏe. Anh ấy được đưa đến bệnh viện nhưng nhanh chóng bình phục và bắt đầu bơi trở lại. Năm 1983, anh trở thành người đầu tiên bơi từ đảo Santa Cruz đến bờ biển California.",
+    "Vào tháng 1 năm 2004, ở tuổi 52, David đã vượt qua eo biển Cook của New Zealand trong 9 giờ 38 phút. Người bơi lớn tuổi nhất trước David chỉ mới 42 tuổi. David đã dành hơn một năm để chuẩn bị cho chuyến bơi vượt eo biển này. Sau đó, anh và vợ bay đến New Zealand để David có thể tập luyện vài tuần ở đó. Nhưng chỉ vài ngày sau khi họ đến, thời tiết cải thiện nên David quyết định bắt đầu cuộc bơi. Anh đã hoàn thành nó với sự giúp đỡ của một đội hỗ trợ. 'Họ thật tuyệt vời,' David nói. 'Họ luôn ở trên một chiếc thuyền ngay bên cạnh tôi! Sau vài giờ, tôi đã nghĩ đến việc dừng lại nhưng tôi đã không làm thế và tiếp tục bơi.'",
+    "Sau đó, David và vợ đã đi du lịch vòng quanh New Zealand trước khi trở về Mỹ."
+  ],
+  "t1-rw-p5": [
+    "Làm bài tập về nhà sớm là một ý hay. Nếu bạn có thể làm xong trước bữa tối {28}, bạn sẽ có nhiều thời gian hơn {29} sau đó để làm những việc mình thích, chẳng hạn như tám chuyện qua điện thoại {30}.",
+    "Ngoài ra, tốt nhất là bạn nên làm bài tập ngay khi giáo viên vừa giao. Như vậy, nếu bài tập khó và bạn cần thời gian {31} để suy nghĩ, bạn vẫn sẽ có đủ thời gian {32} để hoàn thành nó.",
+    "Hãy luôn tắt điện thoại di động và tivi khi bạn đang làm {33} bài tập. Bạn sẽ làm việc hiệu quả hơn nhiều {34} khi không có chúng. Hãy đảm bảo bạn có một không gian yên tĩnh để học tập, với đầy đủ ánh sáng {35} và một chiếc ghế thoải mái."
+  ],
+  "t1-rw-p7": [
+    "Cảm ơn bạn {0} món quà sinh nhật đáng yêu nhé. Mình đã có vài đĩa CD của cùng ca sĩ đó rồi nhưng mình chưa có {41} này. Mình thích nó {42} nhiều.",
+    "Mình {43} một khoảng thời gian tuyệt vời vào ngày sinh nhật. Bố mẹ đã đưa mình {44} một nhà hàng Nhật Bản để ăn trưa. Đồ ăn rất xuất sắc và {45} cả nhà mình đều rất thích. {46} có vài diễn viên nổi tiếng đang ngồi gần {47} bàn của mình. Mình đã nhờ {48} viết tên họ vào thực đơn. Họ đã viết: 'Gửi Sunniya với tất cả yêu thương nhân ngày sinh nhật của bạn'. Đó là {49} một ngày tuyệt vời. Mình sẽ {50} không bao giờ quên việc được gặp họ."
+  ],
+  "t1-rw-p8": [
+    "BLUE JUICE: 16:30 | 19:15 | 20:30",
+    "Moon Race: 15:45 | 20:45",
+    "Giá vé: £4.75",
+    "£5.50 cho các suất chiếu sau 18:00",
+    "Bạn đặt vé giúp mình được không? Tối thứ Sáu mình bận làm rồi nhưng thứ Bảy thì đi được. Mình không muốn xem phim Blue Juice – mình nghĩ phim kia hay hơn. Hay là mình đi suất chiếu muộn hơn nhé? Như vậy trước khi phim bắt đầu chúng mình có thể đi ăn. Mình sẽ đợi bạn ở quán cà phê đối diện lúc 19:30."
+  ],
+  "t1-l-p1-transcript": [
+    "Người phụ nữ: Đi thôi kẻo chúng ta trễ mất. Anh đã tắt đèn trên lầu chưa?",
+    "Người đàn ông: Rồi, nhưng đợi chút đã – anh nghe thấy tiếng đài trong bếp.",
+    "Người phụ nữ: Ôi trời. Đó là tivi đấy. Em đang xem tin tức. Anh ra tắt nó đi rồi em ra nổ máy xe nhé?",
+    "Người đàn ông: Được thôi.",
+    "Cô gái: Bút xanh của tớ đâu rồi nhỉ? Tớ chắc chắn là đã bỏ nó vào túi rồi mà.",
+    "Cậu bé: Ôi, xin lỗi nhé. Tớ mượn làm bài tập về nhà rồi để quên trên bàn bếp mất rồi.",
+    "Cô gái: Tớ không thấy nó đâu cả.",
+    "Cậu bé: À, tớ nhớ ra rồi, nó ở cạnh điện thoại ấy – tớ lại dùng nó để ghi tin nhắn rồi quên không trả lại vào túi cho cậu. Để tớ lấy cho.",
+    "Người phụ nữ: Tối nay con có định tập đàn guitar với mấy bạn ở đây không?",
+    "Cậu bé: Tối nay Matthew có trận bóng đá nên bọn con chuyển sang tập vào ngày mai ạ.",
+    "Người phụ nữ: Vậy con rửa xe giúp mẹ được không? Xe bẩn quá rồi.",
+    "Cậu bé: Con xin lỗi mẹ, con định đi xem Matthew đá bóng. Cuối tuần con sẽ rửa xe cho mẹ nhé.",
+    "Người đàn ông: Khi đi nghỉ ở Kenya, anh có thấy con khỉ nào không?",
+    "Người phụ nữ: Nhiều lắm! Nhưng chúng em không may mắn lắm khi tìm sư tử.",
+    "Người đàn ông: Ôi, tiếc thật! Thế còn voi thì sao?",
+    "Người phụ nữ: Lần này thì không, nhưng năm sau chúng em sẽ quay lại nên hy vọng lúc đó sẽ thấy voi.",
+    "Người đàn ông: Em nghĩ chiếc áo len này mặc với áo khoác của anh có hợp không?",
+    "Người phụ nữ: Màu sắc không hợp lắm. Còn chiếc áo sơ mi xanh tuyệt đẹp đằng kia thì sao?",
+    "Người đàn ông: Nó thì đẹp thật, nhưng anh có nhiều áo sơ mi lắm rồi. Anh cần thứ gì đó ấm để mặc bên trong áo khoác cơ.",
+    "Người phụ nữ: Vậy thì mình sang cửa hàng khác xem sao nhé."
+  ],
+  "t1-l-p2-transcript": [
+    "David: Mình thực sự rất thích tiết học mỹ thuật hôm qua, Eva ạ.",
+    "Eva: Mình cũng vậy, David. Mình thích việc được vào thành phố để vẽ những địa điểm khác nhau. Đây có phải là bức tranh vẽ bảo tàng của bạn không?",
+    "David: Đúng rồi. Còn bạn đã vẽ gì thế?",
+    "Eva: Mình không thể quyết định được giữa lâu đài và khu chợ. Cuối cùng, mình đã vẽ cảnh mọi người đang mua rau củ. Bạn có biết Luke đã vẽ gì không?",
+    "David: Có chứ, mình gặp cậu ấy ở một quán cà phê sau buổi học. Bức tranh của cậu ấy vẽ vài người đang đi dã ngoại trong công viên.",
+    "Eva: Mình biết Mary rất thích vẽ cảnh sông nước. Cậu ấy có ra bờ sông không?",
+    "David: Cậu ấy đến trung tâm thể thao và vẽ vài đứa trẻ đang học bơi. Còn Patrick thì sao?",
+    "Eva: Tụi mình đang đi bộ cùng nhau đến khu chợ thì cậu ấy nhìn thấy một người đang lau cửa sổ ở ngân hàng, thế là cậu ấy dừng lại để vẽ cảnh đó.",
+    "David: Cristina là họa sĩ giỏi nhất đấy. Mình thấy cậu ấy ở phố Bridge, đang ngồi tại một chiếc bàn và uống nước. Cậu ấy đang vẽ một người phục vụ đang nói chuyện với khách hàng. Bức tranh trông đẹp thật sự.",
+    "Eva: Đúng là một tiết học mỹ thuật tuyệt vời!"
+  ],
+  "t1-l-p3-transcript": [
+    "Người đàn ông: Chào Dawn, đã mấy tuần rồi mình không gặp bạn.",
+    "Dawn: À, tháng trước mình có đi California để xem một buổi hòa nhạc.",
+    "Người đàn ông: Bạn mua vé hòa nhạc bằng cách nào vậy?",
+    "Dawn: Máy tính của mình bị hỏng nên không vào mạng được, mà gửi thư thì lâu quá, nên mình đã gọi điện cho phòng vé để đặt mua theo cách đó.",
+    "Người đàn ông: Thật sao? Vé máy bay của bạn có đắt không?",
+    "Dawn: Hầu hết mọi người phải trả ba trăm năm mươi bảng, nhưng vé sinh viên của mình chỉ có hai trăm ba mươi bảng thôi. Ngay cả vé đặt trên mạng cũng tốn tới ba trăm bảng cơ.",
+    "Người đàn ông: Tuyệt thật! Bạn có ở khách sạn sinh viên không?",
+    "Dawn: Mình may mắn lắm! Bạn học cũ của mẹ mình đã cho mình ở nhờ căn hộ của cô ấy. Chỗ đó còn thoải mái hơn nhiều so với việc ở ký túc xá hay khu cắm trại.",
+    "Người đàn ông: Kể mình nghe về buổi hòa nhạc đi.",
+    "Dawn: Ừm, có một nhóm nhạc không đến nên buổi diễn kết thúc sớm hơn một tiếng. Điều đó làm mình bực ghê! Nhưng âm nhạc thì rất tuyệt và cực kỳ sôi động – mình rất thích!",
+    "Người đàn ông: Bạn có đi biển không?",
+    "Dawn: Có chứ, nhưng đi xe buýt đến đó xa quá nên mình chỉ đi đúng một lần thôi. Dù sao thì mình cũng dành phần lớn thời gian để đi mua sắm quần áo rồi.",
+    "Người đàn ông: Nghe mọi chuyện tuyệt thật đấy!"
+  ],
+  "t1-l-p4-transcript": [
+    "Bạn nữ: Tối qua bạn thắng trận đấu không, André?",
+    "André: Có chứ. Mình chơi tiến bộ hơn hẳn từ khi bắt đầu học tennis với thầy giáo mới, thầy Paul.",
+    "Bạn nữ: Bạn học bao lâu một lần?",
+    "André: Mỗi thứ Tư, vì ngày duy nhất khác thầy ấy dạy là thứ Sáu mà mình lại không đi được. Sao bạn không thử đi học cùng mình đi?",
+    "Bạn nữ: Hừm. Học phí bao nhiêu vậy? Đó là câu hỏi đầu tiên bố mẹ mình sẽ hỏi đấy!",
+    "André: Mình trả thầy Paul 12 bảng và thầy dạy mình trong một tiếng. Không đắt đâu.",
+    "Bạn nữ: Đúng rồi. Maria toàn phải trả 18 bảng một tiếng đấy.",
+    "André: Nhưng bạn ấy học ở câu lạc bộ tennis. Còn thầy Paul dạy ở sân tennis trên phố Gerald.",
+    "Bạn nữ: Tên phố đó đánh vần thế nào nhỉ?",
+    "André: G E R A L D.",
+    "Bạn nữ: Được rồi. Thế mấy giờ bạn học? Lần tới mình đến gặp thầy Paul được không?",
+    "André: Được chứ. Mình bắt đầu lúc 6 giờ 15 và chơi đến 7 giờ 15. Bạn cứ đến cùng giờ đó là được.",
+    "Bạn nữ: OK. Mình nên mặc gì nhỉ?",
+    "André: Bạn không cần phải mặc váy tennis đâu. Quần short với áo phông là ổn rồi.",
+    "Bạn nữ: Được thôi. Hẹn gặp bạn lúc đó nhé."
+  ],
+  "t1-l-p5-transcript": [
+    "Người nói: Tuần này mình sẽ kể cho các bạn nghe về khách sạn yêu thích của mình. Nó nằm ở phía tây Ireland và thời điểm tuyệt nhất để đến đó là tháng Sáu. Mình đã yêu thích khách sạn này từ khi còn bé. Nó có tên là The White Hotel vì lúc nào cũng được sơn màu đó. Khách sạn được xây dựng trên một trong những hòn đảo đẹp nhất mà mình từng ghé thăm – đảo Achill. Bạn đọc là 'Akil', nhưng viết là A C H I double L.",
+    "Người nói: Đây là một trong những khách sạn lâu đời nhất ở khu vực này. Nó được xây dựng vào năm 1859 và từ đó đến nay, giới thượng lưu và người nổi tiếng vẫn luôn thích lui tới đây. Bạn có thể ngắm nhìn biển hoặc núi từ mọi căn phòng. Tuy nhiên, rất khó để đặt phòng ở đây vì khách sạn chỉ có 36 phòng và không thể đón quá 50 khách cùng một lúc.",
+    "Người nói: Du khách cũng rất thích nhà hàng của khách sạn. Mọi người từ khắp nơi trên thế giới đến đây để thưởng thức món cá. Cá được đánh bắt ngay trong ngày từ vùng biển quanh đảo. Bạn hãy thử món cá nấu với cà chua xem sao nhé."
+  ],
+  "t2-rw-p1": [
+    "Chuyến dã ngoại của trường ra biển: Đừng quên mang theo đồ ăn trưa nhé!",
+    "Sân bay thành phố: Vui lòng không để hành lý chắn lối thoát hiểm.",
+    "CÔNG VIÊN INGHAM: Sau khi ăn xong, vui lòng mang rác và đồ dùng dã ngoại của bạn về nhà.",
+    "Vui lòng ghi tên và địa chỉ của bạn lên tất cả các vali.",
+    "Tiệm Internet: Gửi email, lướt web với giá £2 mỗi giờ.",
+    "Ga Trung tâm: Luôn giữ hành lý bên mình mọi lúc.",
+    "Tiệm cà phê Pietro: Vui lòng chỉ ăn đồ ăn được mua tại quán.",
+    "BẢO TÀNG NGHỆ THUẬT SOUTHPORT: Xin lỗi, không được phép sử dụng máy ảnh."
+  ],
+  "t2-rw-p3": [
+    "Bố: Chào Sara. Hôm nay ở trường con thế nào?",
+    "Sara: Cũng bình thường ạ. Còn ngày của bố thì sao?",
+    "Bố: Bố ổn, cảm ơn con. Bố vừa đi chơi golf xong.",
+    "Bố: Ồ! Sao lại thế?",
+    "Bố: Tiếc nhỉ. Thế chiều nay con có chơi tennis không?",
+    "Bố: Giỏi lắm! Cuối tuần này bố con mình phải làm một trận mới được.",
+    "Bố: Ý hay đấy. Con muốn đi luôn bây giờ không?",
+    "Bố: Được thôi. Bữa tối sẽ xong lúc 7 giờ, nên khoảng 8 giờ mình đi nhé.",
+    "[A] Cô giáo bảo cả lớp cần học – nhưng mà chán lắm ạ.",
+    "[B] Vâng ạ. Nhưng sao mình không chơi luôn hôm nay nhỉ?",
+    "[C] Bố chơi ở đâu thế ạ?",
+    "[D] Ưm, con nên làm bài tập về nhà trước đã. Mình đi sau nhé.",
+    "[E] Bố may mắn thật đấy! Con lại phải học thêm một tiết toán.",
+    "[F] Con có chơi ạ. Vui lắm, con thắng hết các trận luôn!",
+    "[G] Cũng bình thường ạ. Còn ngày của bố thì sao?",
+    "[H] Vậy thì mình có thể ăn tối sau khi chơi xong ạ."
+  ],
+  "t2-rw-p4": [
+    "Mình tên là Anna King, mình sinh ra ở một thị trấn nhỏ tên là Madison thuộc bang Wyoming, nằm ở trung tâm nước Mỹ. Khi mình hai mươi tuổi, mình chuyển đến bờ biển phía đông, tới một thị trấn ngay phía nam New York để bắt đầu công việc tại một cửa hàng bách hóa. Một ngày nọ, một chàng trai trẻ có mái tóc nâu ngắn đang mua sắm trong cửa hàng nhìn mình và hỏi: 'Bạn có phải là Michelle Golden không?'",
+    "'Không phải,' mình đáp. 'Nhưng ý bạn là Michelle Golden ở Madison phải không?' Anh ấy xác nhận đúng là vậy. Mình kể với anh ấy rằng mình từng học cùng trường với Michelle. Cô ấy không lớn hơn mình bao nhiêu và mọi người thường bảo rằng trông chúng mình rất giống nhau. Sau đó, chàng trai ấy kể rằng Michelle học cùng lớp lịch sử với anh ấy ở trường đại học.",
+    "Sáu tháng sau, mình có một công việc tốt hơn tại một cửa hàng bách hóa khác và chuyển đến bờ biển phía tây để làm việc tại chi nhánh ở San Francisco. Một ngày nọ trên đường đi làm về, một chàng trai trẻ có mái tóc nâu ngắn đi ngang qua mình trên phố và hỏi: 'Bạn có phải là Michelle Golden không?'",
+    "'Không phải,' mình trả lời. 'Bạn đã từng hỏi mình câu đó khi chúng ta gặp nhau ở một cửa hàng cách đây vài nghìn dặm, gần New York rồi mà.'"
+  ],
+  "t2-rw-p5": [
+    "Hổ là loài mèo {0} nhất trong tất cả các loài. Một trăm năm trước, có 100.000 con hổ sống khắp châu Á, nhưng ngày nay {28} chỉ còn khoảng 6000 con, với {29} con đang sống trong các sở thú trên khắp thế giới.",
+    "Hổ thường sống trong rừng nhưng {30} cũng được tìm thấy ở những khu vực ẩm ướt hơn. Hầu hết chúng sống {31} từ 12 đến 18 năm, nhưng trong sở thú chúng có thể sống {32} khi được 25 tuổi. Bộ lông của {33} loài động vật xinh đẹp này có màu cam và đen, nhưng đáng ngạc nhiên là không có hai bộ lông nào giống hệt {34} nhau. Chúng tìm kiếm thức ăn vào ban đêm và sẽ ăn cá, chim cũng như các loài động vật lớn hơn.",
+    "Hổ khác với hầu hết các loài mèo vì chúng thích nước. Chúng là những tay bơi cừ khôi và thường xuống sông khi thời tiết trở nên {35} nóng."
+  ],
+  "t2-rw-p7": [
+    "Cảm ơn bạn {0} đã cho mình ở nhờ {41} nhà bạn tại Ljubljana tuần trước. Slovenia là một đất nước tuyệt vời và {42} thật sự rất vui khi được dành ra {43} vài ngày với bạn và gia đình. Mình đã học được rất {44} nhiều về cách nấu ăn của người Slovenia từ mẹ bạn đấy!",
+    "Mình cũng rất vui khi được gặp gỡ bạn bè của bạn {45} ở trường đại học nữa. Nhắn gửi lời chào của mình đến tất cả {46} họ nhé.",
+    "Mình {47} rất muốn quay lại Slovenia. Nếu có dịp, mình chắc chắn sẽ cố gắng nói được nhiều {48} tiếng của các bạn hơn. {49} Đâu là cuốn sách giáo khoa tiếng Slovenia tốt nhất nhỉ?",
+    "Mình {50} hy vọng mọi người trong gia đình bạn đều khỏe."
+  ],
+  "t2-rw-p8": [
+    "Leo núi (Độ tuổi 13–16): £60",
+    "Chèo thuyền (Độ tuổi 17–19): £80",
+    "Thời gian: 8 giờ 30 sáng hoặc 2 giờ 30 chiều",
+    "Các khóa học bắt đầu: ngày 14 tháng 4 và ngày 21 tháng 4",
+    "Mình đã đặt chỗ cho hai đứa mình vào khóa leo núi buổi chiều tại Camp Bellamy vì chúng mình chưa đủ tuổi để tham gia chèo thuyền. Mình biết bạn đi nghỉ đến tận ngày 15 tháng 4, nên chúng mình sẽ bắt đầu vào ngày 21 tháng 4 nhé. Bạn nhớ mang theo chút đồ ăn, còn giày chuyên dụng thì khi đến nơi chúng mình sẽ được phát."
+  ],
+  "t2-l-p1-transcript": [
+    "Nam: Cho mình đặt lịch hẹn gặp bác sĩ Owen vào sáng mai với ạ.",
+    "Nữ: Ngày mai là thứ Năm rồi. Ông ấy không rảnh lúc nào cả. Chiều thứ Sáu thì sao? Nếu không được thì phải để sáng thứ Hai thôi.",
+    "Nam: Mình không thể đến vào buổi chiều được. Chắc mình phải chọn lịch hẹn buổi sáng vậy.",
+    "Nữ: Được rồi, hẹn gặp bạn lúc 9 giờ nhé. Tên của bạn là...",
+    "Nam: Mình định gọi món gà và salad. Bạn muốn ăn gì?",
+    "Nữ: Ừm, món súp trông ngon đấy, nhưng thời tiết hơi nóng để ăn đồ nóng.",
+    "Nam: Sao bạn không gọi bánh mì sandwich?",
+    "Nữ: Trông chúng không ngon lắm. Mình nghĩ mình sẽ gọi giống bạn thôi.",
+    "Nữ: Chuyến tàu tiếp theo đi Ashford là mấy giờ vậy ạ?",
+    "Nam: Rất tiếc là bạn vừa lỡ chuyến 11 giờ 30 rồi. Chuyến tiếp theo là 12 giờ 45, nhưng bạn sẽ phải đổi tàu. Chuyến 2 giờ 15 thì nhanh hơn vì nó đi thẳng đến Ashford.",
+    "Nữ: Mình không ngại đổi tàu đâu – cho mình một vé khứ hồi nhé.",
+    "Nam: Của bạn đây.",
+    "Nam: Mình vừa mua một chiếc máy ảnh mới.",
+    "Nữ: Trông đắt tiền nhỉ. Những chiếc máy ảnh như thế giá khoảng 150 bảng Anh phải không?",
+    "Nam: Cái này giá 175 bảng nhưng chú bán hàng đã giảm cho mình 15 bảng vì nó là hàng trưng bày ở tủ kính và không còn hộp.",
+    "Nữ: 160 bảng vẫn là nhiều tiền đấy. Hy vọng nó chụp ảnh đẹp!",
+    "Nữ: Bạn có tham gia cuộc thi thể thao hôm thứ Bảy không?",
+    "Nữ: Có chứ. Mình thấy bạn về nhất trong cuộc đua xe đạp. Nhưng môn sở trường của bạn là bơi lội mà, phải không?",
+    "Nữ: Đúng vậy – nhưng mình chỉ về nhì môn đó thôi. Năm tới mình định thử sức cả chạy cự ly 800 mét nữa.",
+    "Nam: Wow! Bạn giỏi thể thao thật đấy!"
+  ],
+  "t2-l-p2-transcript": [
+    "Người đàn ông: Rosie này, bạn đã tìm được phòng cho bữa tiệc sinh nhật của mình chưa?",
+    "Rosie: Rồi ạ, ở khách sạn University. Khách sạn hơi cũ nhưng phòng thì đẹp và rộng rãi.",
+    "Người đàn ông: Bạn có xem qua những nơi khác không?",
+    "Rosie: Có chứ, tận năm nơi lận! Nhưng chỗ nào cũng có vấn đề cả!",
+    "Người đàn ông: Tại sao bạn lại không thích quán Brown's Café?",
+    "Rosie: Mình rất thích chỗ đó nhưng họ đang lắp đặt nhà bếp mới nên sẽ đóng cửa trong hai tháng tới.",
+    "Người đàn ông: Ồ. Thế còn khách sạn Rivers thì sao? Hồi năm ngoái mình đến đó thấy lạnh lắm.",
+    "Rosie: Bây giờ thì khá ấm rồi nhưng lại không được sạch sẽ cho lắm!",
+    "Người đàn ông: Tiếc thật! Thế còn nhà hàng Bridge thì sao? Hay là ở đó tối quá?",
+    "Rosie: Không phải, vấn đề là không còn phòng nào trống vào đúng ngày sinh nhật của mình cả.",
+    "Người đàn ông: Mà ở đó cũng đắt nữa.",
+    "Rosie: Thật ra thì không hẳn, nhưng khách sạn Garden House mới là nơi đắt đỏ.",
+    "Người đàn ông: Ồ đúng rồi, mình biết chỗ đó! Tuần trước mình vừa có một bữa tiệc tối rất tuyệt ở quán Opera Café.",
+    "Rosie: Chỗ đó hợp để ăn tối thôi chứ không đủ rộng cho một bữa tiệc đâu ạ.",
+    "Người đàn ông: Vậy chốt lại là chọn khách sạn University đúng không?",
+    "Rosie: Vâng ạ."
+  ],
+  "t2-l-p3-transcript": [
+    "Joe: Chào bạn, mình muốn hỏi thông tin về các khóa học tiếng Pháp ạ.",
+    "Người phụ nữ: Vâng, tất nhiên rồi. Các lớp dành cho người mới bắt đầu học vào thứ Tư, còn các lớp khác thì học vào thứ Hai hoặc thứ Sáu.",
+    "Joe: Mình là người mới bắt đầu và sắp đi du lịch Pháp. Mình muốn giao tiếp với mọi người trong cửa hàng và đọc được thông tin ở bảo tàng cũng như các địa điểm khác.",
+    "Người phụ nữ: Vậy bạn hãy chọn khóa 'Tiếng Pháp cho khách du lịch' nhé. Nó sẽ phù hợp hơn lớp Tiếng Pháp thương mại, và bạn cũng cần nhiều hơn là chỉ học đàm thoại thông thường.",
+    "Joe: Tuyệt quá. Mình chỉ có thể đi học vào buổi tối thôi.",
+    "Người phụ nữ: Được ạ, lớp bắt đầu lúc 6 giờ 30 phút, có giờ nghỉ giải lao lúc 7 giờ 15 phút và học đến 8 giờ 30 phút.",
+    "Joe: Lớp học có đông không ạ?",
+    "Người phụ nữ: Chúng tôi không bao giờ nhận ít hơn 9 học viên hoặc nhiều hơn 15 học viên... để mình xem nào, hiện tại đang có 14 người, nên nếu có thêm bạn thì lớp sẽ đủ sĩ số.",
+    "Joe: Vâng ạ. Thế còn giáo trình thì sao ạ?",
+    "Người phụ nữ: Bạn sẽ được nhận giáo trình trong buổi học đầu tiên cùng với một cuốn sổ tay đặc biệt. Bạn nhớ mang theo từ điển nhé, nó luôn hữu ích đấy.",
+    "Joe: Vâng ạ. Ồ, học phí khóa này là bao nhiêu vậy ạ?",
+    "Người phụ nữ: Học phí là 170 bảng đối với người ở ngoài thành phố, nhưng sẽ giảm 25 bảng, tức là còn 145 bảng nếu bạn sống ở đây.",
+    "Joe: Ồ, mình sống ở đây mà.",
+    "Người phụ nữ: Tốt quá. Vậy để mình ghi lại tên của bạn nhé..."
+  ],
+  "t2-l-p4-transcript": [
+    "Người đàn ông: Chào buổi sáng. Trung tâm Dịch vụ Xe buýt đây ạ.",
+    "Cô gái: Chào anh, em gọi điện để hỏi về các chuyến xe buýt đi Kendal. Em muốn đi sớm. Chuyến xe đầu tiên khởi hành lúc mấy giờ ạ?",
+    "Người đàn ông: Chuyến xe đi Kendal đầu tiên là lúc 6 giờ 45 phút sáng.",
+    "Cô gái: Giá vé là bao nhiêu ạ?",
+    "Người đàn ông: Vé một chiều là 18 bảng 25 xu, còn vé khứ hồi là 26 bảng.",
+    "Cô gái: Liệu phòng vé có mở cửa sớm như vậy không ạ?",
+    "Người đàn ông: Không, nhưng khi lên xe, bác tài xế sẽ bán vé cho cháu. Cháu nhớ chuẩn bị sẵn tiền lẻ nhé.",
+    "Cô gái: Vâng, được ạ. Anh có thể cho em biết bến xe buýt nằm ở đâu không?",
+    "Người đàn ông: Vâng, nó nằm ở phố Gately. Đánh vần là G A T E L Y.",
+    "Cô gái: Em không chắc phố đó nằm ở đâu ạ.",
+    "Người đàn ông: Nó nằm ở trung tâm thành phố. Cháu có biết bảo tàng không? Bến xe nằm ngay cạnh đó đấy.",
+    "Cô gái: Ồ vâng, em biết rồi. Thế ở bến xe có bán đồ ăn không ạ?",
+    "Người đàn ông: Rất tiếc là ở đó không có quán cà phê, nhưng có một cửa hàng nhỏ. Cháu có thể mua báo và đồ uống ở đó.",
+    "Cô gái: Ồ, vậy thì em sẽ tự mang theo bánh mì sandwich. Em cảm ơn anh. Tạm biệt ạ."
+  ],
+  "t2-l-p5-transcript": [
+    "Michael: Chào Jamie, mình là Michael đây. Tiếc quá bạn không có nhà. Bạn có muốn đi xem kịch với mình không? Có một vở kịch tên là 'Bữa tiệc tối'. Nội dung kể về một nhóm bạn gặp lại nhau sau hai mươi lăm năm để dùng bữa. Mọi người bảo vở này hay lắm.",
+    "Michael: Mình biết sinh nhật bạn là ngày 27 tháng Tám. Vở kịch diễn ra vào ngày 29. Nếu bạn thích, mình sẽ mua vé tặng bạn như một món quà sinh nhật nhé.",
+    "Michael: Vở kịch diễn ra ở Nhà hát Mới. Đó là tòa nhà lớn nằm trên phố Church, ngay đối diện thư viện. Nhà hát mới mở cửa chưa lâu nên bên trong rất đẹp và hiện đại.",
+    "Michael: Vở kịch bắt đầu lúc 8 giờ, hay là chúng mình gặp nhau ở quán cà phê trước đi? Mình sẽ đợi bạn ở đó lúc 6 giờ 45 để chúng mình uống chút gì đó trước khi kịch bắt đầu.",
+    "Michael: Nếu bạn muốn đi, hãy gọi cho mình vào số di động nhé. Số của mình là 0774 322 316. Nói chuyện với bạn sau nhé. Tạm biệt."
+  ]
+};

@@ -1,0 +1,49 @@
+name: Deploy KET 6 Studio to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          VITE_NINEROUTER_BASE_URL: ${{ secrets.VITE_NINEROUTER_BASE_URL }}
+          VITE_NINEROUTER_API_KEY: ${{ secrets.VITE_NINEROUTER_API_KEY }}
+          VITE_NINEROUTER_MODELS: ${{ secrets.VITE_NINEROUTER_MODELS }}
+          VITE_GEMINI_API_KEYS: ${{ secrets.VITE_GEMINI_API_KEYS }}
+          VITE_GEMINI_MODELS: ${{ secrets.VITE_GEMINI_MODELS }}
+          VITE_ELEVENLABS_API_KEY: ${{ secrets.VITE_ELEVENLABS_API_KEY }}
+          VITE_ELEVENLABS_BACKUP_KEY: ${{ secrets.VITE_ELEVENLABS_BACKUP_KEY }}
+          VITE_ELEVENLABS_VOICE_ID: ${{ secrets.VITE_ELEVENLABS_VOICE_ID }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
