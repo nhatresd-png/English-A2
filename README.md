@@ -24,8 +24,6 @@ npm run dev
 Khi chạy local (`npm run dev` hoặc `npm run preview`), Vite tự proxy `/9router-proxy` tới `9Router` để không vướng CORS.
 
 ## Sử dụng trên GitHub Pages
-
-- Truy cập trực tiếp link GitHub Pages của repo: `https://kuncode1311-cloud.github.io/ket6-studio/`
 - Vì lý do bảo mật (tránh lộ/thu hồi API key trên repo công khai), các key cá nhân **không được commit vào mã nguồn**.
 - Trên GitHub Pages, bấm nút **API** ở góc trên bên phải → chọn **Dán nhanh `.env`** (hoặc nhập từng key Gemini / ElevenLabs) → **Lưu cấu hình** (chỉ lưu riêng trên trình duyệt của bạn trong `localStorage`).
 - Khi chạy trên trang tĩnh GitHub Pages, AI tự động xoay vòng **Gemini 2.5 Flash Lite / Flash** (hỗ trợ CORS đầy đủ) và giọng đọc tự động chuyển **ElevenLabs HD → Local Browser TTS** khi hết hạn mức.
