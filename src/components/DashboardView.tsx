@@ -123,7 +123,7 @@ export function DashboardView({
           <div className="space-y-3.5 min-w-0">
             <div className="inline-flex items-center gap-2 rounded-xl bg-white/15 border border-white/25 px-3 py-1 text-xs font-extrabold max-w-full">
               <Sparkles className="w-3.5 h-3.5 text-amber-300 shrink-0" />
-              <span className="leading-snug">ÔnTADR • Ôn Tiếng Anh Đầu Ra A2 • by Trí Kun</span>
+              <span className="leading-snug">ÔnTADR • Ôn Tiếng Anh Đầu Ra A2</span>
             </div>
 
             <div>

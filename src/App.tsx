@@ -712,7 +712,7 @@ export default function App() {
                   Ôn<span className="text-indigo-600 dark:text-indigo-400">TADR</span>
                 </div>
                 <div className="text-[8.5px] sm:text-[10px] font-extrabold text-indigo-600 dark:text-indigo-400 mt-0.5">
-                  by Trí Kun
+                  English A2
                 </div>
               </div>
             </button>
@@ -986,14 +986,9 @@ export default function App() {
           </ViewErrorBoundary>
         </main>
 
-        {/* Minimalist Author Signature Footer */}
+        {/* Footer */}
         <footer className="max-w-6xl w-full mx-auto px-5 pt-1 pb-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs font-bold text-slate-500 dark:text-slate-400">
-          <span>
-            ÔnTADR • Designed &amp; Built{' '}
-            <span className="font-black text-indigo-600 dark:text-indigo-400">
-              by Trí Kun
-            </span>
-          </span>
+          <span>ÔnTADR • Ôn Tiếng Anh Đầu Ra A2</span>
           {userSession && (
             <span className="sm:hidden inline-flex items-center gap-1 text-indigo-600 dark:text-indigo-400">
               <UserRound className="w-3 h-3" />
