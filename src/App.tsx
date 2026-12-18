@@ -927,6 +927,7 @@ export default function App() {
                 initialPart={reviewJump.paper === 'rw' ? reviewJump.partNumber : undefined}
                 focusQuestionId={reviewJump.paper === 'rw' ? reviewJump.questionId : undefined}
                 onJumpToPaper={handleJumpToPaper}
+                onNextSection={() => handleNavigate('listening')}
               />
             )}
 
@@ -943,6 +944,7 @@ export default function App() {
                 initialPart={reviewJump.paper === 'listening' ? reviewJump.partNumber : undefined}
                 focusQuestionId={reviewJump.paper === 'listening' ? reviewJump.questionId : undefined}
                 onJumpToPaper={handleJumpToPaper}
+                onNextSection={() => handleNavigate('speaking')}
               />
             )}
 

@@ -29,6 +29,7 @@ import { buildShuffledExamData, type ShuffledExamData } from '../utils/examShuff
 import { BilingualSubLine, BilingualTranslateButton } from './BilingualTranslateControl';
 import { DialogueDragDropBoard } from './DialogueDragDropBoard';
 import { ExplanationDrawer } from './ExplanationDrawer';
+import { PartBottomBar } from './PartBottomBar';
 import { QuestionAiHelper } from './QuestionAiHelper';
 
 interface ReadingWritingViewProps {
@@ -42,6 +43,7 @@ interface ReadingWritingViewProps {
   initialPart?: number;
   focusQuestionId?: string;
   onJumpToPaper: (bookPage: number) => void;
+  onNextSection?: () => void;
 }
 
 const RW_PARTS = [
@@ -93,6 +95,7 @@ export function ReadingWritingView({
   initialPart,
   focusQuestionId,
   onJumpToPaper,
+  onNextSection,
 }: ReadingWritingViewProps) {
   const [activePart, setActivePart] = useState<number>(initialPart ?? 1);
   const [checkedParts, setCheckedParts] = useState<Record<string, boolean>>({});
@@ -299,14 +302,6 @@ export function ReadingWritingView({
                   <span>Xáo lại</span>
                 </button>
               )}
-              <button
-                type="button"
-                onClick={handleCheckPart}
-                className="tactile-btn px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white border-emerald-800 text-xs font-extrabold inline-flex items-center gap-1.5 cursor-pointer"
-              >
-                <CheckCircle2 className="w-3.5 h-3.5" />
-                Chấm điểm
-              </button>
               <button
                 type="button"
                 onClick={() => setShowAllExplanations((v) => !v)}
@@ -1861,6 +1856,24 @@ export function ReadingWritingView({
             </div>
           </div>
         </div>
+      )}
+
+      {(!examMode || examSubmitted) && (
+        <PartBottomBar
+          partNumber={activePart}
+          answered={currentStat.answered}
+          correct={currentStat.correct}
+          total={currentStat.total}
+          isRevealed={isPartRevealed}
+          firstUnansweredId={currentQs.find((q) => !(answers[q.id] || '').trim())?.id}
+          nextPart={RW_PARTS.find((p) => p.num === activePart + 1) ?? null}
+          nextSectionLabel="Chuyển qua Luyện Nghe (Paper 2)"
+          accent="indigo"
+          onCheckPart={handleCheckPart}
+          onResetPart={handleReset}
+          onGoNextPart={() => setActivePart((p) => Math.min(9, p + 1))}
+          onGoNextSection={onNextSection}
+        />
       )}
     </div>
   );

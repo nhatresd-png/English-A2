@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
-  CheckCircle2,
   ChevronDown,
   ChevronUp,
   Eye,
@@ -18,6 +17,7 @@ import { useBilingualTranslation } from '../hooks/useBilingualTranslation';
 import { AudioPlayer } from './AudioPlayer';
 import { BilingualSubLine, BilingualTranslateButton } from './BilingualTranslateControl';
 import { ExplanationDrawer } from './ExplanationDrawer';
+import { PartBottomBar } from './PartBottomBar';
 
 interface ListeningViewProps {
   test: TestData;
@@ -30,6 +30,7 @@ interface ListeningViewProps {
   initialPart?: number;
   focusQuestionId?: string;
   onJumpToPaper: (bookPage: number) => void;
+  onNextSection?: () => void;
 }
 
 const L_PARTS = [
@@ -68,6 +69,7 @@ export function ListeningView({
   initialPart,
   focusQuestionId,
   onJumpToPaper,
+  onNextSection,
 }: ListeningViewProps) {
   const [activePart, setActivePart] = useState<number>(initialPart ?? 1);
   const [checkedParts, setCheckedParts] = useState<Record<string, boolean>>({});
@@ -204,14 +206,6 @@ export function ListeningView({
                   <span>Xáo lại</span>
                 </button>
               )}
-              <button
-                type="button"
-                onClick={() => setCheckedParts((p) => ({ ...p, [partKey]: true }))}
-                className="tactile-btn px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white border-emerald-800 text-xs font-extrabold inline-flex items-center gap-1.5 cursor-pointer"
-              >
-                <CheckCircle2 className="w-3.5 h-3.5" />
-                Chấm điểm
-              </button>
               <button
                 type="button"
                 onClick={() => setShowAllExplanations((v) => !v)}
@@ -879,6 +873,32 @@ export function ListeningView({
             </div>
           )}
         </div>
+      )}
+
+      {(!examMode || examSubmitted) && (
+        <PartBottomBar
+          partNumber={activePart}
+          answered={currentStat.answered}
+          correct={currentStat.correct}
+          total={currentStat.total}
+          isRevealed={isPartRevealed}
+          firstUnansweredId={currentQs.find((q) => !(answers[q.id] || '').trim())?.id}
+          nextPart={L_PARTS.find((p) => p.num === activePart + 1) ?? null}
+          nextSectionLabel="Chuyển qua Nói với AI (Paper 3)"
+          accent="amber"
+          onCheckPart={() => setCheckedParts((p) => ({ ...p, [partKey]: true }))}
+          onResetPart={() => {
+            setCheckedParts((p) => ({ ...p, [partKey]: false }));
+            setShowAllExplanations(false);
+            setShowTranscript(false);
+            onResetPart(currentQs.map((q) => q.id));
+          }}
+          onGoNextPart={() => {
+            setActivePart((p) => Math.min(5, p + 1));
+            setShowTranscript(false);
+          }}
+          onGoNextSection={onNextSection}
+        />
       )}
     </div>
   );
