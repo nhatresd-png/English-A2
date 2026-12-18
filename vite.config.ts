@@ -10,7 +10,7 @@ const devProxies = {
 };
 
 export default defineConfig({
-  base: './',
+  base: '/English-A2/',
   plugins: [react(), tailwindcss()],
   build: {
     rollupOptions: {
