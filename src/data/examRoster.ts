@@ -119,5 +119,7 @@ export const EXAM_ROSTER_NAMES: readonly string[] = [
   "Trần Thiên Vũ",
   "Nguyễn Ngọc Ý",
   "Nguyễn Thị Kim Yến",
-  "Tuất Tấn Được"
+  "Tuất Tấn Được",
+  "Mai Thanh Nhàn",
+  "Đặng Thị Ngọc Phú"
 ];
