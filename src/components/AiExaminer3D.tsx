@@ -145,7 +145,7 @@ export function AiExaminer3D({
 
     const loader = new GLTFLoader();
     loader.load(
-      '/avatars/brunette.glb',
+      './avatars/brunette.glb',
       (gltf) => {
         if (disposed) return;
         const avatar = gltf.scene;

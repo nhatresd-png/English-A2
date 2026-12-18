@@ -332,6 +332,31 @@ export function getActiveSessionMeta(): { sessionId: string | null; userName: st
   };
 }
 
+function readLocalCookieFallbackSession(): UserSessionInfo | null {
+  const fallbackName = readClientCookie(COOKIE_NAME_KEY);
+  if (!fallbackName) return null;
+  const fallback: UserSessionInfo = {
+    id: readClientCookie(SESSION_COOKIE_KEY) || 'local',
+    name: fallbackName,
+    startedAt: Date.now(),
+    lastSeenAt: Date.now(),
+    endedAt: null,
+    activeSeconds: 0,
+    currentTab: 'dashboard',
+    device: 'Browser',
+    aiCalls: 0,
+    aiSuccessCalls: 0,
+    aiFailCalls: 0,
+    promptTokens: 0,
+    completionTokens: 0,
+    totalTokens: 0,
+    lastModelUsed: '',
+    lastAiAt: 0,
+  };
+  activeSession = fallback;
+  return fallback;
+}
+
 export async function fetchCurrentSession(): Promise<UserSessionInfo | null> {
   clearClientCookie('ket6_sid');
   clearClientCookie('ket6_uname');
@@ -347,7 +372,8 @@ export async function fetchCurrentSession(): Promise<UserSessionInfo | null> {
       cache: 'no-store',
       headers: Object.keys(headers).length ? headers : undefined,
     });
-    if (res.ok) {
+    const contentType = res.headers.get('content-type') || '';
+    if (res.ok && contentType.includes('application/json')) {
       const data = (await res.json()) as { session: UserSessionInfo | null };
       if (data.session) {
         activeSession = data.session;
@@ -361,32 +387,16 @@ export async function fetchCurrentSession(): Promise<UserSessionInfo | null> {
       }
       clearClientCookie(COOKIE_NAME_KEY);
       clearClientCookie(SESSION_COOKIE_KEY);
+      activeSession = null;
+      return null;
     }
+    // Non-JSON or 404/405 response means static hosting (e.g. GitHub Pages) without backend
+    const fallback = readLocalCookieFallbackSession();
+    if (fallback) return fallback;
   } catch {
     // Fallback to client cookie if running purely static without server.mjs
-    const fallbackName = readClientCookie(COOKIE_NAME_KEY);
-    if (fallbackName) {
-      const fallback: UserSessionInfo = {
-        id: readClientCookie(SESSION_COOKIE_KEY) || 'local',
-        name: fallbackName,
-        startedAt: Date.now(),
-        lastSeenAt: Date.now(),
-        endedAt: null,
-        activeSeconds: 0,
-        currentTab: 'dashboard',
-        device: 'Browser',
-        aiCalls: 0,
-        aiSuccessCalls: 0,
-        aiFailCalls: 0,
-        promptTokens: 0,
-        completionTokens: 0,
-        totalTokens: 0,
-        lastModelUsed: '',
-        lastAiAt: 0,
-      };
-      activeSession = fallback;
-      return fallback;
-    }
+    const fallback = readLocalCookieFallbackSession();
+    if (fallback) return fallback;
   }
   activeSession = null;
   return null;
@@ -411,7 +421,8 @@ export async function startUserSession(
       },
       body: JSON.stringify({ name: cleanName, currentTab, forceNew, deviceId, deviceHint }),
     });
-    if (res.ok) {
+    const contentType = res.headers.get('content-type') || '';
+    if (res.ok && contentType.includes('application/json')) {
       const data = (await res.json()) as { session: UserSessionInfo };
       activeSession = data.session;
       writeClientCookie(COOKIE_NAME_KEY, data.session.name, 2592000);
