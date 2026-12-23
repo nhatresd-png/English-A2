@@ -530,7 +530,7 @@ export function AdminDashboardView({ onBack }: AdminDashboardViewProps) {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `ontadr-hoc-vien-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `englisha2-studio-hoc-vien-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -538,13 +538,13 @@ export function AdminDashboardView({ onBack }: AdminDashboardViewProps) {
   if (!adminUnlocked) {
     return (
       <div className="max-w-md mx-auto py-10">
-        <div className="rounded-3xl bg-white dark:bg-slate-900 border-[3px] border-slate-300 dark:border-slate-700 shadow-lg overflow-hidden">
-          <div className="bg-gradient-to-r from-slate-900 to-indigo-900 px-6 py-5 text-white flex items-center gap-3">
-            <div className="w-11 h-11 rounded-2xl bg-white/10 border border-white/25 flex items-center justify-center">
-              <Shield className="w-6 h-6 text-amber-300" />
+        <div className="rounded-2xl bg-white dark:bg-[#0e1e33] border border-sky-200 dark:border-sky-800 shadow-lg overflow-hidden">
+          <div className="bg-gradient-to-br from-sky-600 via-blue-700 to-cyan-700 px-6 py-5 text-white flex items-center gap-3 border-b border-sky-500/30">
+            <div className="w-10 h-10 rounded-xl bg-white/15 border border-white/25 flex items-center justify-center">
+              <Shield className="w-5 h-5 text-white" />
             </div>
             <div>
-              <h1 className="text-lg font-black">Trang Quản Trị ÔnTADR</h1>
+              <h1 className="text-lg font-bold">Quản trị EnglishA2 Studio</h1>
               <p className="text-xs text-slate-300 font-semibold">
                 Theo dõi học viên online, cookie phiên, lượt gọi AI &amp; Token
               </p>

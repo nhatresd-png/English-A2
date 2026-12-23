@@ -23,6 +23,7 @@ import type { PaperId, Part9Data, TestId } from '../types/exam';
 
 export interface ExamResultModalProps {
   open: boolean;
+  userName?: string;
   testId: TestId | 'mix';
   questionIds?: string[];
   answers: Record<string, string>;
@@ -101,6 +102,7 @@ function playResultChime(passed: boolean) {
 
 export function ExamResultModal({
   open,
+  userName,
   testId,
   questionIds,
   answers,
@@ -288,15 +290,9 @@ export function ExamResultModal({
     <div className="fixed inset-0 z-[70] bg-slate-950/75 backdrop-blur-sm p-2.5 sm:p-5 flex items-center justify-center overflow-y-auto">
       <canvas ref={confettiRef} className="fixed inset-0 pointer-events-none z-[75]" />
 
-      <div className="relative z-10 w-full max-w-4xl max-h-[93vh] flex flex-col rounded-[26px] border-[3.5px] border-b-[7px] border-indigo-950 dark:border-cyan-400 bg-white dark:bg-slate-900 shadow-2xl overflow-hidden animate-pop">
-        {/* 1. MOS-INSPIRED ROYAL SCORE HERO BANNER */}
-        <div
-          className={`relative px-5 py-5 sm:px-7 sm:py-6 text-white border-b-[3px] ${
-            stats.passed
-              ? 'bg-gradient-to-br from-indigo-700 via-blue-800 to-slate-900 border-indigo-950 dark:border-cyan-500/50'
-              : 'bg-gradient-to-br from-slate-800 via-indigo-950 to-slate-900 border-slate-950 dark:border-slate-700'
-          }`}
-        >
+      <div className="relative z-10 w-full max-w-4xl max-h-[93vh] flex flex-col rounded-2xl border border-sky-200 dark:border-sky-800 bg-white dark:bg-[#0e1e33] shadow-2xl overflow-hidden animate-pop">
+        {/* Ocean Blue & Sky Score Banner */}
+        <div className="relative px-5 py-5 sm:px-7 sm:py-6 text-white border-b border-sky-500/30 bg-gradient-to-br from-sky-600 via-blue-700 to-cyan-700">
           <button
             type="button"
             onClick={onClose}
@@ -318,9 +314,9 @@ export function ExamResultModal({
                 {stats.passed ? <Crown className="w-8 h-8" /> : <Award className="w-8 h-8" />}
               </div>
               <div>
-                <div className="inline-flex items-center gap-1.5 rounded-lg bg-white/15 border border-white/25 px-2.5 py-0.5 text-[11px] font-black uppercase tracking-wider">
-                  <Sparkles className="w-3 h-3 text-amber-300" />
-                  Báo cáo kết quả Thi thử • {testId === 'mix' ? 'Trộn 2 Đề (Đề 1 + Đề 2)' : `Đề ${testId}`}
+                <div className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/15 px-2.5 py-0.5 text-[11px] font-semibold tracking-wide text-slate-200">
+                  <Sparkles className="w-3 h-3 text-slate-300" />
+                  Báo cáo kết quả{userName ? ` • ${userName}` : ''} • {testId === 'mix' ? 'Trộn 2 Đề (Đề 1 + Đề 2)' : `Đề ${testId}`}
                 </div>
                 <h2 className="text-xl sm:text-2xl font-black tracking-tight mt-1">
                   {stats.merit

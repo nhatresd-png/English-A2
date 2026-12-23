@@ -40,92 +40,91 @@
     transform: rotateY(180deg);
   }
 
-  /* Soft aurora mesh + faint dot grid canvas so white cards pop and the page feels alive */
+  /* Clean Ocean Blue & Sky canvas — fresh, bright, calm for study sessions */
   body {
-    background-color: #eaf0fb;
-    color: #0f172a;
+    background-color: #f0f7ff;
+    color: #0c1f38;
     min-height: 100vh;
     overflow-x: clip;
     background-image:
-      radial-gradient(rgba(79, 70, 229, 0.13) 1px, transparent 1.4px),
-      radial-gradient(60% 50% at 6% 4%, rgba(99, 102, 241, 0.24), transparent 70%),
-      radial-gradient(50% 45% at 96% 8%, rgba(56, 189, 248, 0.22), transparent 70%),
-      radial-gradient(55% 45% at 92% 92%, rgba(236, 72, 153, 0.14), transparent 70%),
-      radial-gradient(55% 50% at 4% 96%, rgba(16, 185, 129, 0.16), transparent 70%),
-      linear-gradient(180deg, #f3f6fe 0%, #e6ecf9 100%);
-    background-size: 22px 22px, auto, auto, auto, auto, auto;
+      radial-gradient(55% 45% at 8% 4%, rgba(56, 189, 248, 0.16), transparent 70%),
+      radial-gradient(50% 45% at 94% 6%, rgba(14, 165, 233, 0.14), transparent 70%),
+      radial-gradient(50% 45% at 88% 95%, rgba(2, 132, 199, 0.1), transparent 70%),
+      linear-gradient(180deg, #f5faff 0%, #eaf3fd 100%);
     background-attachment: fixed;
   }
 
   .dark body {
-    background-color: #070b14;
-    color: #f8fafc;
+    background-color: #06111f;
+    color: #f0f9ff;
     background-image:
-      radial-gradient(rgba(148, 163, 255, 0.1) 1px, transparent 1.4px),
-      radial-gradient(60% 50% at 6% 4%, rgba(99, 102, 241, 0.26), transparent 70%),
-      radial-gradient(50% 45% at 96% 8%, rgba(14, 165, 233, 0.16), transparent 70%),
-      radial-gradient(55% 45% at 92% 92%, rgba(217, 70, 239, 0.14), transparent 70%),
-      radial-gradient(55% 50% at 4% 96%, rgba(20, 184, 166, 0.14), transparent 70%),
-      linear-gradient(180deg, #0a0f1c 0%, #060912 100%);
-    background-size: 22px 22px, auto, auto, auto, auto, auto;
+      radial-gradient(55% 45% at 8% 4%, rgba(14, 165, 233, 0.18), transparent 70%),
+      radial-gradient(50% 45% at 94% 6%, rgba(56, 189, 248, 0.12), transparent 70%),
+      linear-gradient(180deg, #071526 0%, #040c16 100%);
   }
 }
 
 @layer components {
-  /* Thick, Crisp, Unmistakably Separated Tactile Card */
+  /* Modern Minimalist Card (Ocean Blue & Sky tint) */
   .tactile-card {
     background-color: #ffffff;
-    border: 2.5px solid #94a3b8;
-    border-bottom-width: 5.5px;
-    border-radius: 22px;
+    border: 1px solid #dbeafe;
+    border-radius: 16px;
     box-shadow:
-      0 10px 24px -10px rgba(15, 23, 42, 0.14),
-      0 2px 6px -2px rgba(15, 23, 42, 0.06);
+      0 1px 2px rgba(2, 132, 199, 0.05),
+      0 8px 24px -16px rgba(12, 74, 110, 0.16);
     transition:
-      transform 150ms cubic-bezier(0.22, 1, 0.36, 1),
-      border-color 150ms ease,
-      box-shadow 150ms ease;
+      transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 160ms ease,
+      box-shadow 160ms ease;
   }
 
   .dark .tactile-card {
-    background-color: #141c2c;
-    border-color: #475569;
+    background-color: #0e1e33;
+    border-color: #1e3a5f;
     box-shadow:
-      0 12px 28px -10px rgba(0, 0, 0, 0.65),
-      0 2px 6px -2px rgba(0, 0, 0, 0.4);
+      0 1px 2px rgba(0, 0, 0, 0.35),
+      0 12px 28px -18px rgba(0, 0, 0, 0.7);
   }
 
   .tactile-card-interactive:hover {
-    transform: translateY(-3px);
+    transform: translateY(-2px);
+    border-color: #7dd3fc;
     box-shadow:
-      0 16px 30px -10px rgba(15, 23, 42, 0.2),
-      0 4px 10px -2px rgba(15, 23, 42, 0.08);
+      0 4px 14px -4px rgba(14, 165, 233, 0.18),
+      0 16px 32px -18px rgba(2, 132, 199, 0.24);
+  }
+
+  .dark .tactile-card-interactive:hover {
+    border-color: #38bdf8;
+    box-shadow:
+      0 6px 18px -6px rgba(14, 165, 233, 0.25),
+      0 16px 32px -18px rgba(0, 0, 0, 0.75);
   }
 
   .tactile-card-interactive:active {
-    transform: translateY(2px);
-    border-bottom-width: 3px;
+    transform: translateY(0);
   }
 
-  /* Thick 3D Tactile Button */
+  /* Modern Minimalist Button */
   .tactile-btn {
-    border-width: 2px;
-    border-bottom-width: 4.5px;
+    border-width: 1px;
+    box-shadow: 0 1px 2px rgba(2, 132, 199, 0.1);
     transition:
-      transform 95ms ease,
-      border-bottom-width 95ms ease,
+      transform 100ms ease,
       background-color 140ms ease,
       border-color 140ms ease,
-      box-shadow 140ms ease;
+      box-shadow 140ms ease,
+      filter 140ms ease;
   }
 
   .tactile-btn:hover:not(:disabled) {
-    filter: brightness(1.02);
+    filter: brightness(1.03);
+    box-shadow: 0 4px 14px -4px rgba(2, 132, 199, 0.24);
   }
 
   .tactile-btn:active:not(:disabled) {
-    transform: translateY(2px);
-    border-bottom-width: 2px;
+    transform: scale(0.985);
   }
 }
 
@@ -240,67 +239,62 @@
 
 .led-border-shell {
   position: relative;
-  border-radius: 24px;
-  padding: 3px;
+  border-radius: 20px;
+  padding: 2px;
   background: conic-gradient(
     from var(--led-angle),
+    #0284c7,
+    #0ea5e9,
     #38bdf8,
-    #6366f1,
-    #a855f7,
-    #ec4899,
-    #10b981,
-    #38bdf8
+    #7dd3fc,
+    #0284c7
   );
-  animation: ledSpin 5.5s linear infinite;
+  animation: ledSpin 6.5s linear infinite;
   box-shadow:
-    0 12px 32px -10px rgba(99, 102, 241, 0.38),
-    0 0 18px -4px rgba(56, 189, 248, 0.28);
+    0 12px 30px -12px rgba(2, 132, 199, 0.36),
+    0 0 18px -6px rgba(56, 189, 248, 0.28);
 }
 
 .led-border-shell.led-speaking {
   background: conic-gradient(
     from var(--led-angle),
+    #0ea5e9,
     #34d399,
-    #06b6d4,
     #38bdf8,
-    #6366f1,
     #10b981,
-    #34d399
+    #0ea5e9
   );
-  animation: ledSpin 2.2s linear infinite;
+  animation: ledSpin 2.6s linear infinite;
   box-shadow:
-    0 14px 36px -8px rgba(16, 185, 129, 0.55),
-    0 0 26px -2px rgba(6, 182, 212, 0.45);
+    0 12px 32px -12px rgba(14, 165, 233, 0.45),
+    0 0 18px -6px rgba(52, 211, 153, 0.28);
 }
 
 .led-border-shell.led-listening {
   background: conic-gradient(
     from var(--led-angle),
     #fb7185,
-    #f43f5e,
-    #f59e0b,
-    #ec4899,
+    #e11d48,
+    #38bdf8,
     #fb7185
   );
-  animation: ledSpin 1.8s linear infinite;
+  animation: ledSpin 2.2s linear infinite;
   box-shadow:
-    0 14px 36px -8px rgba(244, 63, 94, 0.55),
-    0 0 26px -2px rgba(236, 72, 153, 0.45);
+    0 12px 32px -12px rgba(225, 29, 72, 0.42),
+    0 0 18px -6px rgba(244, 63, 94, 0.25);
 }
 
 .led-border-shell.led-thinking {
   background: conic-gradient(
     from var(--led-angle),
-    #facc15,
-    #a855f7,
+    #7dd3fc,
+    #0ea5e9,
+    #0369a1,
     #38bdf8,
-    #ec4899,
-    #facc15
+    #7dd3fc
   );
-  animation: ledSpin 1.6s linear infinite;
-  box-shadow:
-    0 14px 36px -8px rgba(168, 85, 247, 0.52),
-    0 0 24px -2px rgba(250, 204, 21, 0.38);
+  animation: ledSpin 2.2s linear infinite;
+  box-shadow: 0 12px 30px -12px rgba(14, 165, 233, 0.42);
 }
 
 .ai-answer-glow {

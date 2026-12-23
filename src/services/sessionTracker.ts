@@ -262,6 +262,8 @@ export interface AdminStatsResponse {
 
 const COOKIE_NAME_KEY = 'ket6_uname_v2';
 const SESSION_COOKIE_KEY = 'ket6_sid_v2';
+const LOGGED_OUT_COOKIE_KEY = 'ket6_logged_out';
+const VISIT_SESSION_KEY = 'ket6_visit_active_v1';
 const DEVICE_ID_STORAGE_KEY = 'ket6_device_id';
 const DEVICE_ID_COOKIE_KEY = 'ket6_did';
 let activeSession: UserSessionInfo | null = null;
@@ -357,9 +359,32 @@ function readLocalCookieFallbackSession(): UserSessionInfo | null {
   return fallback;
 }
 
+function isVisitSessionActive(): boolean {
+  if (typeof window === 'undefined') return false;
+  try {
+    return sessionStorage.getItem(VISIT_SESSION_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function setVisitSessionActive(active: boolean) {
+  if (typeof window === 'undefined') return;
+  try {
+    if (active) sessionStorage.setItem(VISIT_SESSION_KEY, '1');
+    else sessionStorage.removeItem(VISIT_SESSION_KEY);
+  } catch {
+    // ignore storage errors
+  }
+}
+
 export async function fetchCurrentSession(): Promise<UserSessionInfo | null> {
   clearClientCookie('ket6_sid');
   clearClientCookie('ket6_uname');
+  if (readClientCookie(LOGGED_OUT_COOKIE_KEY) === '1' || !isVisitSessionActive()) {
+    activeSession = null;
+    return null;
+  }
   const deviceId = getOrCreateDeviceId();
   const deviceHint = await getClientDeviceHint();
   try {
@@ -425,6 +450,8 @@ export async function startUserSession(
     if (res.ok && contentType.includes('application/json')) {
       const data = (await res.json()) as { session: UserSessionInfo };
       activeSession = data.session;
+      setVisitSessionActive(true);
+      clearClientCookie(LOGGED_OUT_COOKIE_KEY);
       writeClientCookie(COOKIE_NAME_KEY, data.session.name, 2592000);
       try {
         localStorage.setItem(DEVICE_ID_STORAGE_KEY, data.session.id);
@@ -445,6 +472,8 @@ export async function startUserSession(
   }
 
   const localId = `local_${Math.random().toString(36).slice(2, 10)}`;
+  setVisitSessionActive(true);
+  clearClientCookie(LOGGED_OUT_COOKIE_KEY);
   writeClientCookie(SESSION_COOKIE_KEY, localId);
   writeClientCookie(COOKIE_NAME_KEY, cleanName);
   const localSess: UserSessionInfo = {
@@ -607,6 +636,8 @@ export function trackStudentEvent(
 export async function endUserSession(): Promise<void> {
   const meta = getActiveSessionMeta();
   activeSession = null;
+  setVisitSessionActive(false);
+  writeClientCookie(LOGGED_OUT_COOKIE_KEY, '1', 2592000);
   clearClientCookie(COOKIE_NAME_KEY);
   clearClientCookie(SESSION_COOKIE_KEY);
   clearClientCookie('ket6_sid');
@@ -615,6 +646,7 @@ export async function endUserSession(): Promise<void> {
     await fetch('/api/session/end', {
       method: 'POST',
       credentials: 'same-origin',
+      keepalive: true,
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ sessionId: meta.sessionId }),
     });

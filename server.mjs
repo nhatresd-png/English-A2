@@ -12,7 +12,6 @@ import {
   getStorageInfo,
   heartbeatSession,
   initStore,
-  pruneNonRosterSessions,
   recordActivityEvent,
   recordAiCallResult,
   recordAttemptFailure,
@@ -24,7 +23,6 @@ import {
   startOrResumeSession,
   updateSessionGeo,
 } from './db.mjs';
-import { EXAM_ROSTER_NAMES, validateRosterName } from './examRoster.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DIST_DIR = path.join(__dirname, 'dist');
@@ -32,6 +30,7 @@ const PORT = Number(process.env.PORT || 3000);
 const SESSION_COOKIE_NAME = 'ket6_sid_v2';
 const DEVICE_COOKIE_NAME = 'ket6_did';
 const USER_NAME_COOKIE = 'ket6_uname_v2';
+const LOGGED_OUT_COOKIE = 'ket6_logged_out';
 const ONLINE_WINDOW_MS = 45_000; // Consider user online if heartbeat within 45s
 
 // Optional fallback: load .env.local if running `npm start` locally (ignored on Railway where env vars come from dashboard)
@@ -231,6 +230,7 @@ function parseCookies(req) {
 function buildSessionCookies(sessionId, deviceId, maxAgeSec = 2592000) {
   const list = [
     `${SESSION_COOKIE_NAME}=${encodeURIComponent(sessionId)}; Path=/; SameSite=Lax; Max-Age=${maxAgeSec}`,
+    `${LOGGED_OUT_COOKIE}=; Path=/; SameSite=Lax; Max-Age=0`,
   ];
   const did = deviceId || sessionId;
   if (did) {
@@ -1289,6 +1289,17 @@ function validateVietnameseName(raw) {
   return { valid: true, normalized };
 }
 
+function validateSimpleName(raw) {
+  const normalized = String(raw || '').normalize('NFC').trim().replace(/\s+/g, ' ');
+  if (!normalized) {
+    return { valid: false, normalized, error: 'Vui lòng nhập tên của bạn nhé!' };
+  }
+  if (normalized.length > 50) {
+    return { valid: false, normalized: normalized.slice(0, 50), error: 'Tên tối đa 50 ký tự nhé!' };
+  }
+  return { valid: true, normalized };
+}
+
 async function handleSessionStart(req, res) {
   let body;
   try {
@@ -1297,7 +1308,7 @@ async function handleSessionStart(req, res) {
     return sendJson(res, 400, { error: err.message });
   }
 
-  const check = validateRosterName(body.name);
+  const check = validateSimpleName(body.name);
   if (!check.valid) {
     const cookies = parseCookies(req);
     const deviceId = getRequestDeviceId(req, cookies, body.deviceId);
@@ -1345,12 +1356,30 @@ async function handleSessionStart(req, res) {
 
 async function handleSessionMe(req, res) {
   const cookies = parseCookies(req);
+  if (cookies[LOGGED_OUT_COOKIE] === '1') {
+    return sendJson(
+      res,
+      200,
+      { session: null },
+      {
+        'Set-Cookie': [
+          'ket6_sid=; Path=/; SameSite=Lax; Max-Age=0',
+          'ket6_uname=; Path=/; SameSite=Lax; Max-Age=0',
+          `${SESSION_COOKIE_NAME}=; Path=/; SameSite=Lax; Max-Age=0`,
+          `${USER_NAME_COOKIE}=; Path=/; SameSite=Lax; Max-Age=0`,
+        ],
+      }
+    );
+  }
   const sid = cookies[SESSION_COOKIE_NAME];
   const deviceId = getRequestDeviceId(req, cookies, '');
   const deviceFp = computeDeviceFingerprint(req);
   const rawUname = cookies[USER_NAME_COOKIE];
-  const unameCheck = validateRosterName(rawUname);
+  const unameCheck = validateSimpleName(rawUname);
   const validUname = unameCheck.valid ? unameCheck.normalized : '';
+  if (!sid && !validUname) {
+    return sendJson(res, 200, { session: null });
+  }
   const session = await rehydrateOrTouchSession({
     sid,
     deviceId,
@@ -1360,7 +1389,7 @@ async function handleSessionMe(req, res) {
     device: detectDevice(req),
     deviceName: parseDeviceName(req, req.headers['x-device-hint']),
   });
-  if (session && validateRosterName(session.name).valid) {
+  if (session && validateSimpleName(session.name).valid) {
     triggerGeoLookupForSession(req, session.id);
     return sendJson(res, 200, { session }, { 'Set-Cookie': buildSessionCookies(session.id, deviceId || session.id) });
   }
@@ -1389,7 +1418,7 @@ async function handleSessionHeartbeat(req, res) {
   const cookies = parseCookies(req);
   const sid = String(body.sessionId || cookies[SESSION_COOKIE_NAME] || '').trim();
   const rawUname = String(body.userName || cookies[USER_NAME_COOKIE] || '').trim();
-  const nameCheck = validateRosterName(rawUname);
+  const nameCheck = validateSimpleName(rawUname);
   if (!sid || !nameCheck.valid) {
     return sendJson(res, 200, { ok: false, reason: 'require_relogin' });
   }
@@ -1424,7 +1453,15 @@ async function handleSessionEnd(req, res) {
     res,
     200,
     { ok: true },
-    { 'Set-Cookie': `${SESSION_COOKIE_NAME}=; Path=/; SameSite=Lax; Max-Age=0` }
+    {
+      'Set-Cookie': [
+        'ket6_sid=; Path=/; SameSite=Lax; Max-Age=0',
+        'ket6_uname=; Path=/; SameSite=Lax; Max-Age=0',
+        `${SESSION_COOKIE_NAME}=; Path=/; SameSite=Lax; Max-Age=0`,
+        `${USER_NAME_COOKIE}=; Path=/; SameSite=Lax; Max-Age=0`,
+        `${LOGGED_OUT_COOKIE}=1; Path=/; SameSite=Lax; Max-Age=2592000`,
+      ],
+    }
   );
 }
 
@@ -2180,10 +2217,6 @@ const server = http.createServer(async (req, res) => {
 });
 
 const storage = await initStore();
-const pruned = await pruneNonRosterSessions(EXAM_ROSTER_NAMES);
-if (pruned > 0) {
-  console.log(`[KET 6 Studio] Pruned ${pruned} legacy non-roster session(s).`);
-}
 server.listen(PORT, '0.0.0.0', () => {
   const srv = getServerConfig();
   console.log(
